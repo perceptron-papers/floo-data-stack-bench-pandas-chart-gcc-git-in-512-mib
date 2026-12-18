@@ -1,0 +1,175 @@
+{
+  "org": "floo-org",
+  "app": "perceptron-comparisons-1218",
+  "size": "small (1 vCPU, 512 MiB)",
+  "n": 8,
+  "exec_walls_s": [
+    3.066,
+    2.263,
+    2.428,
+    2.423,
+    2.478,
+    2.371,
+    2.371,
+    2.353
+  ],
+  "exec_median_s": 2.397,
+  "exec_min_s": 2.263,
+  "exec_max_s": 3.066,
+  "create_median_s": 0.606,
+  "peak_rss_mib_max": 109.5,
+  "rows": [
+    {
+      "i": 0,
+      "create_s": 0.613,
+      "exec_wall_s": 3.066,
+      "terminate_s": 0.778,
+      "import_s": 1.463,
+      "analysis_s": 0.364,
+      "rows": 200000,
+      "groups": 50,
+      "top_city_sum": 416839.1,
+      "chart_bytes": 19693,
+      "gcc_out": "hi",
+      "peak_rss_mib": 109.1,
+      "versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2"
+      }
+    },
+    {
+      "i": 1,
+      "create_s": 0.611,
+      "exec_wall_s": 2.263,
+      "terminate_s": 0.488,
+      "import_s": 1.204,
+      "analysis_s": 0.25,
+      "rows": 200000,
+      "groups": 50,
+      "top_city_sum": 416839.1,
+      "chart_bytes": 19693,
+      "gcc_out": "hi",
+      "peak_rss_mib": 109.0,
+      "versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2"
+      }
+    },
+    {
+      "i": 2,
+      "create_s": 0.602,
+      "exec_wall_s": 2.428,
+      "terminate_s": 0.636,
+      "import_s": 1.202,
+      "analysis_s": 0.283,
+      "rows": 200000,
+      "groups": 50,
+      "top_city_sum": 416839.1,
+      "chart_bytes": 19693,
+      "gcc_out": "hi",
+      "peak_rss_mib": 109.2,
+      "versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2"
+      }
+    },
+    {
+      "i": 3,
+      "create_s": 0.603,
+      "exec_wall_s": 2.423,
+      "terminate_s": 0.503,
+      "import_s": 1.264,
+      "analysis_s": 0.282,
+      "rows": 200000,
+      "groups": 50,
+      "top_city_sum": 416839.1,
+      "chart_bytes": 19693,
+      "gcc_out": "hi",
+      "peak_rss_mib": 109.0,
+      "versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2"
+      }
+    },
+    {
+      "i": 4,
+      "create_s": 0.623,
+      "exec_wall_s": 2.478,
+      "terminate_s": 0.594,
+      "import_s": 1.198,
+      "analysis_s": 0.288,
+      "rows": 200000,
+      "groups": 50,
+      "top_city_sum": 416839.1,
+      "chart_bytes": 19693,
+      "gcc_out": "hi",
+      "peak_rss_mib": 109.2,
+      "versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2"
+      }
+    },
+    {
+      "i": 5,
+      "create_s": 0.564,
+      "exec_wall_s": 2.371,
+      "terminate_s": 0.729,
+      "import_s": 1.181,
+      "analysis_s": 0.251,
+      "rows": 200000,
+      "groups": 50,
+      "top_city_sum": 416839.1,
+      "chart_bytes": 19693,
+      "gcc_out": "hi",
+      "peak_rss_mib": 109.5,
+      "versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2"
+      }
+    },
+    {
+      "i": 6,
+      "create_s": 0.595,
+      "exec_wall_s": 2.371,
+      "terminate_s": 0.543,
+      "import_s": 1.198,
+      "analysis_s": 0.286,
+      "rows": 200000,
+      "groups": 50,
+      "top_city_sum": 416839.1,
+      "chart_bytes": 19693,
+      "gcc_out": "hi",
+      "peak_rss_mib": 109.1,
+      "versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2"
+      }
+    },
+    {
+      "i": 7,
+      "create_s": 0.609,
+      "exec_wall_s": 2.353,
+      "terminate_s": 0.512,
+      "import_s": 1.219,
+      "analysis_s": 0.273,
+      "rows": 200000,
+      "groups": 50,
+      "top_city_sum": 416839.1,
+      "chart_bytes": 19693,
+      "gcc_out": "hi",
+      "peak_rss_mib": 109.3,
+      "versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2"
+      }
+    }
+  ]
+}
